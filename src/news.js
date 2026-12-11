@@ -10,6 +10,60 @@
 //   image: optional file in public/img/news/, e.g. 'img/news/canarias-2027.jpg'
 export default [
   {
+    date: '2026-12-09',
+    id: '2026-12-09-visita-upc',
+    image: 'img/news/upc-gctm-visita-2026.jpg',
+    type: 'outreach',
+    title: [
+      'Visita d’estudiants de Ciències i Tecnologies del Mar de la UPC',
+      'Visita de estudiantes de Ciencias y Tecnologías del Mar de la UPC',
+      'Visit from UPC Marine Sciences and Technologies students',
+    ],
+    text: [
+      'El 9 de desembre un grup d’estudiants del Grau en Ciències i Tecnologies del Mar de la Universitat Politècnica de Catalunya (UPC) va visitar l’ICM-CSIC. Els vam presentar el projecte TECTUGA i els desenvolupaments que estem fent amb els nostres vehicles autònoms de superfície (ASV), amb un dels BlueBoats damunt la taula. La flota ja té tres BlueBoats, cadascun amb la seva feina: recuperar boies, cartografiar el fons i escoltar marques acústiques.',
+      'El 9 de diciembre un grupo de estudiantes del Grado en Ciencias y Tecnologías del Mar de la Universitat Politècnica de Catalunya (UPC) visitó el ICM-CSIC. Les presentamos el proyecto TECTUGA y los desarrollos que estamos haciendo con nuestros vehículos autónomos de superficie (ASV), con uno de los BlueBoats sobre la mesa. La flota ya tiene tres BlueBoats, cada uno con su tarea: recuperar boyas, cartografiar el fondo y escuchar marcas acústicas.',
+      'On 9 December a group of students from the Bachelor’s degree in Marine Sciences and Technologies at the Universitat Politècnica de Catalunya (UPC) visited ICM-CSIC. We presented the TECTUGA project and the work we are doing on our autonomous surface vehicles (ASVs), with one of the BlueBoats on the table. The fleet now has three BlueBoats, each with its own job: recovering buoys, mapping the seafloor and listening for acoustic tags.',
+    ],
+  },
+  {
+    date: '2026-12-04',
+    id: '2026-12-04-thelma',
+    image: 'img/news/espai-vela-thelma-3asv.jpg',
+    type: 'campaign',
+    title: [
+      'Primera prova dels receptors acústics en un BlueBoat',
+      'Primera prueba de los receptores acústicos en un BlueBoat',
+      'First test of acoustic receivers on a BlueBoat',
+    ],
+    text: [
+      'A l’Espai Vela de la Facultat de Nàutica de Barcelona (FNB-UPC) vam provar per primer cop els receptors acústics de Thelma Biotel muntats en un dels nostres BlueBoats. Amb aquests receptors, el vehicle pot escoltar les marques acústiques que es fan servir per seguir animals marins, un pas clau perquè la flota d’ASV pugui seguir tortugues marcades des de la superfície. A la foto, els nostres tres BlueBoats a l’aigua.',
+      'En el Espai Vela de la Facultat de Nàutica de Barcelona (FNB-UPC) probamos por primera vez los receptores acústicos de Thelma Biotel montados en uno de nuestros BlueBoats. Con estos receptores, el vehículo puede escuchar las marcas acústicas que se usan para seguir animales marinos, un paso clave para que la flota de ASV pueda seguir tortugas marcadas desde la superficie. En la foto, nuestros tres BlueBoats en el agua.',
+      'At the Espai Vela of the Barcelona School of Nautical Studies (FNB-UPC) we tested, for the first time, the Thelma Biotel acoustic receivers mounted on one of our BlueBoats. With these receivers the vehicle can listen for the acoustic tags used to follow marine animals, a key step towards an ASV fleet that tracks tagged turtles from the surface. In the photo, our three BlueBoats in the water.',
+    ],
+    links: [
+      { label: 'Thelma Biotel', url: 'https://www.thelmabiotel.com/' },
+    ],
+  },
+  {
+    date: '2026-11-27',
+    id: '2026-11-27-gran-canaria',
+    image: 'img/news/gran-canaria-2026-turtlecam.jpg',
+    type: 'campaign',
+    title: [
+      'Primera campanya de TECTUGA a Gran Canària',
+      'Primera campaña de TECTUGA en Gran Canaria',
+      'First TECTUGA campaign in Gran Canaria',
+    ],
+    text: [
+      'Nathan J. Robinson i Ruth Doñate-Ordoñez (ICM-CSIC), juntament amb ADS Biodiversidad, han fet la primera campanya de TECTUGA a Gran Canària. En els primers dies, tres tortugues verdes van gravar gairebé deu hores de vídeo des del seu punt de vista a la badia de Santa Águeda (El Pajar). És la primera vegada que es veu com viuen en aquest espai marí protegit i com interaccionen entre elles i amb altres espècies. Les imatges també mostren l’impacte humà: trànsit d’embarcacions, fondeig sobre praderies de seba, soroll i residus. Les TurtleCams, desenvolupades amb Arribada Initiative, s’enganxen a la closca amb ventoses que es deixen anar soles al cap d’unes hores; després suren i es recuperen localitzant-les per radiofreqüència. L’equip d’ADS Biodiversidad va marcar i foto-identificar les tortugues i en va recollir mostres. (Foto: Alex Basha)',
+      'Nathan J. Robinson y Ruth Doñate-Ordoñez (ICM-CSIC), junto con ADS Biodiversidad, han realizado la primera campaña de TECTUGA en Gran Canaria. En los primeros días, tres tortugas verdes grabaron casi diez horas de vídeo desde su punto de vista en la bahía de Santa Águeda (El Pajar). Es la primera vez que se observa cómo viven en este espacio marino protegido y cómo interactúan entre ellas y con otras especies. Las imágenes también muestran el impacto humano: tráfico de embarcaciones, fondeo sobre praderas de sebadal, ruido y residuos. Las TurtleCams, desarrolladas con Arribada Initiative, se fijan al caparazón con ventosas que se sueltan solas tras unas horas; después flotan y se recuperan localizándolas por radiofrecuencia. El equipo de ADS Biodiversidad marcó y foto-identificó las tortugas y recogió muestras. (Foto: Alex Basha)',
+      'Nathan J. Robinson and Ruth Doñate-Ordoñez (ICM-CSIC), together with ADS Biodiversidad, carried out the first TECTUGA campaign in Gran Canaria. In the first days, three green turtles recorded almost ten hours of video from their own point of view in Santa Águeda Bay (El Pajar). It is the first time anyone has seen how they live in this marine protected area and how they interact with each other and with other species. The footage also shows the human impact: boat traffic, anchoring on seagrass meadows, noise and litter. The TurtleCams, developed with Arribada Initiative, attach to the shell with suction cups that release on their own after a few hours; they then float and are recovered by locating them with radio signals. The ADS Biodiversidad team tagged, photo-identified and sampled the turtles. (Photo: Alex Basha)',
+    ],
+    links: [
+      { label: 'Instagram · Alex Basha', url: 'https://www.instagram.com/p/DgPUxEVjf_s/' },
+    ],
+  },
+  {
     date: '2026-11-20',
     id: '2026-11-20-espai-vela',
     image: 'img/news/espai-vela-2asv-equip.jpg',
